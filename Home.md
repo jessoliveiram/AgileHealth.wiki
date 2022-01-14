@@ -45,7 +45,7 @@ O sistema pretende facilitar o contato do médico com o paciente, através da au
 
 ## Processo de Negócio 
 
-<image> 
+![](https://github.com/jessoliveiram/AgileHealth/blob/main/bpmn_image.png)
 
 ### Riscos Identificados
 
